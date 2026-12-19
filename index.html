@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Учебный маршрут — выбор направления</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="model.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="top"><div class="brand"><span class="logo">У</span><span>Учебный маршрут<small>Навигатор направлений</small></span></div><span class="badge">Учебный прототип</span></header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">ПРОФОРИЕНТАЦИЯ</p>
+      <h1>Найдите направление<br>по своим интересам</h1>
+      <p>Оцените интерес к пяти видам деятельности. Сервис сравнит ваши ответы с описаниями направлений и покажет, что можно изучить дальше.</p>
+    </section>
+    <div class="workspace">
+      <section class="panel" aria-labelledby="questions-title">
+        <div class="step">01 / ПРОФИЛЬ</div>
+        <h2 id="questions-title">Ваши интересы</h2>
+        <p class="muted">1 — не интересует, 5 — очень интересно.</p>
+        <form id="profile"><div id="questions"></div><button type="submit">Сравнить направления <span aria-hidden="true">→</span></button></form>
+      </section>
+      <section class="panel results" aria-labelledby="results-title" aria-live="polite">
+        <div class="step">02 / РЕЗУЛЬТАТ</div>
+        <h2 id="results-title">Подходящие направления</h2>
+        <div id="result"><p class="muted">Заполните профиль и нажмите «Сравнить направления».</p></div>
+      </section>
+    </div>
+    <aside class="note"><strong>Как читать результат</strong><p>Процент отражает сходство интересов с учебным профилем. Сравнение помогает составить список для изучения. Условия поступления и программы проверяйте на сайтах университетов.</p></aside>
+  </main>
+  <footer>Учебный прототип · Данные профиля остаются в текущей вкладке</footer>
+</body>
+</html>
